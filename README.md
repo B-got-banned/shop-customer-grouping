@@ -185,7 +185,7 @@ The app is deployed on **Streamlit Community Cloud** from this repository (branc
 ### Possible improvements
 - Add behavioural features such as Recency, Frequency and Monetary value (RFM).
 - Compare Gaussian Mixture Models or DBSCAN.
-- Re-train periodically to handle data drift, and pin exact package versions in `requirements.txt`.
+- Re-train periodically to handle data drift.
 
 ---
 
