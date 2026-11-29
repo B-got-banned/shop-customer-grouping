@@ -18,8 +18,8 @@ An unsupervised machine learning project that segments mall shoppers into distin
 | Squad | Members | Assigned Files | Key Tasks |
 | :--- | :--- | :--- | :--- |
 | **1. Data & EDA** | *(Peace, Zeme)* | `notebooks/01_eda.ipynb` | Inspect dataset (`info`, `describe`, missing values), plot Age/Income/Spending distributions and Gender breakdown. |
-| **2. Modeling & Validation** | *(Sunmola, Tanya, Tope)* | `notebooks/02_kmeans_model.ipynb`, `models/kmeans_model.joblib`, `data/customers_grouped.csv` | Document the K-Means pipeline, plot Silhouette & Elbow curves, test 3-feature (`Age` included) vs. 2-feature clustering, and finalize model artifacts. |
-| **3. Business Insights** | *(Kingsley, Mark)* | `docs/insights_report.md` | Analyze `customers_grouped.csv` via `groupby` statistics, define the 5 customer personas, and write marketing recommendations. |
+| **2. Modeling & Validation** | *(Tanya, Tope)* | `notebooks/02_kmeans_model.ipynb`, `models/kmeans_model.joblib`, `data/customers_grouped.csv` | Document the K-Means pipeline, plot Silhouette & Elbow curves, test 3-feature (`Age` included) vs. 2-feature clustering, and finalize model artifacts. |
+| **3. Business Insights** | *(Sunmola, Mark)* | `docs/insights_report.md` | Analyze `customers_grouped.csv` via `groupby` statistics, define the 5 customer personas, and write marketing recommendations. |
 | **4. Python Frontend** | *(Bethel, Nifemi)* | `app/streamlit_app.py` | Build interactive dashboard displaying cluster visualizations, summary metrics, and a live new-customer predictor. |
 
 ---
