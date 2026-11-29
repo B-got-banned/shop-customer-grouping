@@ -1,6 +1,7 @@
 # 🛍️ Shop Customer Grouping (K-Means Clustering)
 
 An unsupervised machine learning project that segments mall shoppers into distinct behavioral personas based on their **Annual Income** and **Spending Score**, complete with an interactive **Streamlit** dashboard for live customer classification.
+### [🌐 Live Demo](https://shop-customer-grouping.streamlit.app/)
 
 ---
 
