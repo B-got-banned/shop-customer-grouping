@@ -7,7 +7,7 @@ An unsupervised machine learning project that segments mall shoppers into distin
 ## 📁 Project Structure
 - `data/` — Raw `Mall_Customers.csv` dataset and processed `customers_grouped.csv` with cluster assignments.
 - `notebooks/` — Jupyter notebooks for Exploratory Data Analysis (`01_eda.ipynb`) and K-Means Modeling (`02_kmeans_model.ipynb`).
-- `models/` — Serialized Scikit-Learn `Pipeline` (`kmeans_model.joblib`).
+- `export/models/` — Serialized Scikit-Learn `Pipeline` (`kmeans_model.joblib`).
 - `app/` — Interactive Python web frontend (`streamlit_app.py`).
 - `docs/` — Customer persona analysis and marketing strategy (`insights_report.md`).
 
@@ -28,7 +28,7 @@ An unsupervised machine learning project that segments mall shoppers into distin
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/B-got-banned/shop-customer-grouping.git](https://github.com/B-got-banned/shop-customer-grouping.git)
+   git clone https://github.com/B-got-banned/shop-customer-grouping.git
    cd shop-customer-grouping
 2. **Install dependencies:**
    ```bash
